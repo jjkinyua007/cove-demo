@@ -1,0 +1,174 @@
+.brand-statement {
+  position: relative;
+  overflow: hidden;
+
+  padding: 10rem 5vw 0;
+
+  background: #0d0f10;
+  color: #f2f0e8;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.brand-statement-top {
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: 7rem;
+
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+
+  color: #777770;
+}
+
+.statement-content {
+  position: relative;
+  z-index: 2;
+}
+
+.statement-content h2 {
+  width: fit-content;
+
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(5rem, 13vw, 13rem);
+  font-weight: 700;
+  line-height: 0.7;
+  letter-spacing: -0.09em;
+  text-transform: uppercase;
+}
+
+.statement-content h2 span {
+  display: block;
+
+  color: #6f8a91;
+}
+
+.statement-content .statement-offset {
+  margin-left: 17vw;
+}
+
+.statement-content h2:last-child span {
+  color: #c8ff00;
+}
+
+.statement-bottom {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  margin-top: 7rem;
+  padding-bottom: 8rem;
+}
+
+.statement-bottom p {
+  max-width: 310px;
+
+  font-size: 0.85rem;
+  line-height: 1.7;
+
+  color: #777770;
+}
+
+.statement-mark {
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #44494a;
+  border-radius: 50%;
+
+  color: #f2f0e8;
+}
+
+.marquee {
+  position: relative;
+
+  width: calc(100% + 10vw);
+  margin-left: -5vw;
+
+  padding: 1.5rem 0;
+
+  overflow: hidden;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  background: #111415;
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+
+  width: max-content;
+
+  animation: marqueeMove 22s linear infinite;
+}
+
+.marquee-track span {
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: clamp(1.5rem, 3vw, 3rem);
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.marquee-track i {
+  font-size: 1rem;
+  font-style: normal;
+
+  color: #c8ff00;
+}
+
+@keyframes marqueeMove {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-statement {
+    padding: 7rem 6vw 0;
+  }
+
+  .brand-statement-top {
+    margin-bottom: 5rem;
+  }
+
+  .statement-content h2 {
+    font-size: clamp(4.5rem, 19vw, 7rem);
+  }
+
+  .statement-content .statement-offset {
+    margin-left: 8vw;
+  }
+
+  .statement-bottom {
+    margin-top: 5rem;
+    padding-bottom: 6rem;
+  }
+
+  .statement-mark {
+    width: 50px;
+    height: 50px;
+  }
+
+  .marquee {
+    width: calc(100% + 12vw);
+    margin-left: -6vw;
+  }
+}

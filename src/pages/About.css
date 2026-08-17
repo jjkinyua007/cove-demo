@@ -1,0 +1,443 @@
+.about-page {
+  background: #080808;
+  color: #f2f0e8;
+}
+
+/* HERO */
+
+.about-hero {
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding: 9rem 5vw 5rem;
+
+  position: relative;
+}
+
+.about-hero-label {
+  position: absolute;
+  top: 9rem;
+  left: 5vw;
+  right: 5vw;
+
+  display: flex;
+  justify-content: space-between;
+
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+
+  color: #777770;
+}
+
+.about-hero h1 {
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: clamp(6rem, 17vw, 17rem);
+  font-weight: 700;
+
+  line-height: 0.68;
+  letter-spacing: -0.1em;
+
+  text-transform: uppercase;
+}
+
+.about-hero h1 span {
+  display: block;
+  margin-left: 12vw;
+
+  color: #6f8a91;
+}
+
+.about-hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  margin-top: 6rem;
+}
+
+.about-hero-bottom p {
+  max-width: 330px;
+
+  font-size: 0.85rem;
+  line-height: 1.7;
+
+  color: #777770;
+}
+
+.about-scroll {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+
+  font-size: 0.6rem;
+  letter-spacing: 0.15em;
+
+  color: #555b5c;
+}
+
+/* IDEA */
+
+.about-idea {
+  display: grid;
+  grid-template-columns: 25% 75%;
+
+  padding: 10rem 5vw;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.about-section-number {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+
+  color: #777770;
+}
+
+.about-idea-content {
+  max-width: 900px;
+}
+
+.about-idea-content h2 {
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: clamp(4rem, 9vw, 9rem);
+  font-weight: 600;
+
+  line-height: 0.75;
+  letter-spacing: -0.08em;
+}
+
+.about-idea-content h2 span {
+  display: block;
+  margin-left: 8vw;
+
+  color: #6f8a91;
+}
+
+.about-idea-content p {
+  max-width: 450px;
+
+  margin-top: 4rem;
+
+  font-size: 0.9rem;
+  line-height: 1.8;
+
+  color: #777770;
+}
+
+/* VISUAL */
+
+.about-visual {
+  padding: 0 5vw;
+}
+
+.about-visual-image {
+  position: relative;
+
+  height: 75vh;
+
+  overflow: hidden;
+
+  background: #151515;
+}
+
+.about-visual-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  filter: grayscale(30%) brightness(0.55);
+}
+
+.about-visual-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.05),
+      rgba(0, 0, 0, 0.75)
+    );
+}
+
+.about-visual-text {
+  position: absolute;
+
+  left: 3rem;
+  right: 3rem;
+  bottom: 3rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.about-visual-text span {
+  font-size: 0.7rem;
+  color: #c8ff00;
+}
+
+.about-visual-text strong {
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: clamp(3rem, 7vw, 7rem);
+  line-height: 0.8;
+  letter-spacing: -0.07em;
+}
+
+/* PHILOSOPHY */
+
+.about-philosophy {
+  padding: 12rem 5vw;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 3rem;
+
+  margin-top: 7rem;
+}
+
+.philosophy-grid article {
+  padding-top: 1.5rem;
+
+  border-top: 1px solid #303435;
+}
+
+.philosophy-grid span {
+  font-size: 0.65rem;
+
+  color: #777770;
+}
+
+.philosophy-grid h3 {
+  margin-top: 5rem;
+
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: clamp(3rem, 5vw, 5rem);
+  letter-spacing: -0.06em;
+}
+
+.philosophy-grid p {
+  max-width: 280px;
+
+  margin-top: 2rem;
+
+  font-size: 0.8rem;
+  line-height: 1.7;
+
+  color: #777770;
+}
+
+/* STATEMENT */
+
+.about-statement {
+  min-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 8rem 5vw;
+}
+
+.about-statement > p:first-child {
+  margin-bottom: 4rem;
+
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+
+  color: #777770;
+}
+
+.about-statement h2 {
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: clamp(4.5rem, 11vw, 11rem);
+  font-weight: 700;
+
+  line-height: 0.72;
+  letter-spacing: -0.09em;
+}
+
+.about-statement h2 span {
+  display: block;
+
+  color: #c8ff00;
+}
+
+.statement-line {
+  width: 120px;
+  height: 1px;
+
+  margin: 4rem 0;
+
+  background: #555b5c;
+}
+
+.about-statement > p:last-child {
+  font-size: 0.8rem;
+
+  color: #777770;
+}
+
+/* CTA */
+
+.about-cta {
+  min-height: 80vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  padding: 8rem 5vw;
+
+  background: #0d0f10;
+}
+
+.about-cta > p {
+  margin-bottom: 3rem;
+
+  font-size: 0.65rem;
+  letter-spacing: 0.18em;
+
+  color: #777770;
+}
+
+.about-cta h2 {
+  font-family: "Space Grotesk", sans-serif;
+
+  font-size: clamp(5rem, 13vw, 13rem);
+  font-weight: 700;
+
+  line-height: 0.7;
+  letter-spacing: -0.1em;
+}
+
+.about-cta h2 span {
+  display: block;
+
+  color: #6f8a91;
+}
+
+.about-cta a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+
+  margin-top: 4rem;
+  padding-bottom: 0.6rem;
+
+  border-bottom: 1px solid #555b5c;
+
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+
+  transition:
+    gap 0.3s ease,
+    color 0.3s ease;
+}
+
+.about-cta a:hover {
+  gap: 1.2rem;
+  color: #c8ff00;
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 90vh;
+    padding: 8rem 6vw 5rem;
+  }
+
+  .about-hero-label {
+    top: 7rem;
+    left: 6vw;
+    right: 6vw;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(5rem, 20vw, 8rem);
+  }
+
+  .about-hero-bottom {
+    display: block;
+    margin-top: 5rem;
+  }
+
+  .about-scroll {
+    margin-top: 2rem;
+  }
+
+  .about-idea {
+    display: block;
+    padding: 7rem 6vw;
+  }
+
+  .about-idea-content {
+    margin-top: 4rem;
+  }
+
+  .about-idea-content h2 {
+    font-size: clamp(4rem, 17vw, 7rem);
+  }
+
+  .about-visual {
+    padding: 0 6vw;
+  }
+
+  .about-visual-image {
+    height: 65vh;
+  }
+
+  .about-visual-text {
+    left: 1.5rem;
+    right: 1.5rem;
+    bottom: 1.5rem;
+  }
+
+  .about-visual-text strong {
+    font-size: clamp(2.5rem, 11vw, 5rem);
+  }
+
+  .about-philosophy {
+    padding: 8rem 6vw;
+  }
+
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+    margin-top: 5rem;
+  }
+
+  .philosophy-grid h3 {
+    margin-top: 3rem;
+  }
+
+  .about-statement {
+    min-height: 70vh;
+  }
+
+  .about-cta {
+    min-height: 70vh;
+  }
+}
